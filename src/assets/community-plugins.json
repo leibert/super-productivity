@@ -353,5 +353,13 @@
       "downloadUrl": "https://github.com/nkte-X/sp-liquid-glass-ui/releases/download/v1.1.0/liquid-glass-ui-1.1.0.zip",
       "sha256": "54674668aab97b0ed328e9570610ac495e827c8f412ee07fc3422e74bf03c42d"
     }
+  },
+  {
+    "name": "Todoist Sync",
+    "shortDescription": "Bidirectional task sync between Super Productivity and Todoist. Provides an option to run the plugin on a remote docker image so multiple SP clients don't fall out of sync",
+    "url": "https://github.com/leibert/superTodoist",
+    "author": "leibert",
+    "authorUrl": "https://github.com/leibert",
+    "id": "todoist-sync"
   }
 ]
